@@ -2,7 +2,7 @@
 
 ## Hudba (složka `hudba/`)
 Kevin MacLeod (incompetech.com), licence Creative Commons: By Attribution 4.0 — http://creativecommons.org/licenses/by/4.0/
-Upraveno: sjednocená hlasitost (-18 LUFS), MP3 96 kb/s.
+Upraveno: sjednocená hlasitost (-18 LUFS), MP3 96 kb/s. Složka `hudba-m/` = tytéž skladby pro mobil (mono, 48 kb/s; 1.0-3-57).
 
 | soubor | skladba |
 |---|---|
@@ -31,3 +31,6 @@ Nahrávky z freesound.org s licencí CC0 (volné dílo). Seznam s čísly zvuků
 
 
 Další efekty (r27-41, sázky v hostinci): Meta Open Sound / Oculus Audio Pack (CC0), Kenney Impact Sounds (CC0) a kohoutí kokrhání ze SoundBible.com (Public Domain). Podrobnosti jsou v `zvuky.json`.
+
+## Lehké verze pro mobil (1.0-3-57)
+`hudba-m/` a `prostredi-m/` jsou zmenšené kopie skladeb a nahrávek prostředí (mono, 48 / 40 kb/s) — stejní autoři a licence jako originály.
