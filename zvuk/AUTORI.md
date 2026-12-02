@@ -34,3 +34,11 @@ Další efekty (r27-41, sázky v hostinci): Meta Open Sound / Oculus Audio Pack 
 
 ## Lehké verze pro mobil (1.0-3-57)
 `hudba-m/` a `prostredi-m/` jsou zmenšené kopie skladeb a nahrávek prostředí (mono, 48 / 40 kb/s) — stejní autoři a licence jako originály.
+
+## Souboj na jevišti (složka `boj/`, 1.0-3-76)
+Zvuky úderů, střel, kroků, zvěře, hlasů a efektů souboje. Vše s licencí CC0 (volné dílo):
+- freesound.org, zvuky č. 394180, 398430, 442817, 179222, 442769, 547042, 60024, 471097, 521830, 504626, 395331, 397169, 483190, 625501, 190595, 342204, 841350, 563491, 208654, 533825, 813621, 486953, 384901, 384890, 160478, 452180, 505828, 610998, 128227, 396801, 475296, 796094, 826716, 534336, 273647, 594400, 325274, 539956, 244926, 391448, 581594, 423293, 213005
+- Kenney (kenney.nl) a OpenGameArt.org — balíčky CC0 (RPG Audio, Impact Sounds, 80 CC0 RPG SFX)
+- několik zvuků z dosavadních efektů hry (složka `efekty/`)
+
+Upraveno: střih, sjednocená hlasitost, MP3 mono.
