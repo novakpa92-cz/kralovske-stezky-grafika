@@ -42,3 +42,6 @@ Zvuky úderů, střel, kroků, zvěře, hlasů a efektů souboje. Vše s licenc�
 - několik zvuků z dosavadních efektů hry (složka `efekty/`)
 
 Upraveno: střih, sjednocená hlasitost, MP3 mono.
+
+### Hlasy zvířat (složka `boj/`, 1.0-3-79)
+Divočák, medvěd, krysa, netopýr, pes, kočka, liška, sokol, havran a sova – freesound.org, licence CC0, zvuky č. 352698, 233181, 842313, 764944, 344972, 442907, 170454, 439441, 771873, 763026, 288941, 536753, 217767, 487509, 320721, 625501, 829986, 277058, 485952, 146963, 679954, 559270, 634005, 616995, 703013, 250095, 67356, 558396, 558397, 871240, 575806. Upraveno: střih, sjednocená hlasitost, MP3 mono.
