@@ -348,5 +348,40 @@
   "zdroj": "SoundBible.com — Rooster Crow (Mike Koenig)",
   "url": "https://soundbible.com/1218-Rooster-Crow.html",
   "licence": "Public Domain"
+ },
+ "zaby": {
+  "freesound": 135561,
+  "url": "https://freesound.org/s/135561/",
+  "licence": "CC0"
+ },
+ "kapky": {
+  "freesound": 177958,
+  "url": "https://freesound.org/s/177958/",
+  "licence": "CC0"
+ },
+ "potok": {
+  "freesound": 197023,
+  "url": "https://freesound.org/s/197023/",
+  "licence": "CC0"
+ },
+ "havrani": {
+  "freesound": 386768,
+  "url": "https://freesound.org/s/386768/",
+  "licence": "CC0"
+ },
+ "bazant": {
+  "freesound": 169185,
+  "url": "https://freesound.org/s/169185/",
+  "licence": "CC0"
+ },
+ "jelen": {
+  "freesound": 826421,
+  "url": "https://freesound.org/s/826421/",
+  "licence": "CC0"
+ },
+ "muflon": {
+  "freesound": 186921,
+  "url": "https://freesound.org/s/186921/",
+  "licence": "CC0"
  }
 }
