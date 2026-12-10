@@ -48,3 +48,14 @@ Divočák, medvěd, krysa, netopýr, pes, kočka, liška, sokol, havran a sova �
 
 ### Skutečné nahrávky do souboje (1.1-8, Pavel 9. 12.)
 `chuze-*` (kroky po hlíně), `chuzetezka-*` (krok v brnění), `stitbuch-*` (krytí – bouchání do štítu), `stitzasah-*` (zásah do štítu), `plech-*` (zásah do plechu), `rana-*` (tvrdý úder) – Kenney (kenney.nl) RPG Audio a Impact Sounds, licence CC0. Upraveno: střih, spojení dvou úderů, sjednocená hlasitost, MP3 mono.
+
+## Hudební nástroje (složka `nastroje/`, 1.1-12)
+Versilian Community Sample Library (VCSL), Versilian Studios — licence CC0 1.0 (volné dílo) — https://github.com/sgossner/VCSL
+Upraveno: oříznuto, doznění, sjednocená hlasitost (-18 LUFS), mono MP3 96 kb/s.
+
+| soubory | nástroj ve hře | zdroj ve VCSL |
+|---|---|---|
+| loutna-* | loutna | Chordophones/Strumstick (Finger) |
+| fletna-* | flétna | Aerophones/Baroque Soprano Recorder (Sustain) |
+| fidula-* | fidula | Chordophones/Psaltery, Bowed and Plucked (LongBow) |
+| buben-* | buben | Membranophones/Frame Drum |
