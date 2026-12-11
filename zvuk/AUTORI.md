@@ -25,6 +25,21 @@ Upraveno: sjednocená hlasitost (-18 LUFS), MP3 96 kb/s. Složka `hudba-m/` = ty
 | boss-1 | Strength of the Titans |
 | boss-2 | Clash Defiant |
 | smutek-1 | Dark Times |
+| mesto-den-4 | Galway |
+| mesto-den-5 | Fiddles McGinty |
+| mesto-den-6 | Industrious Ferret |
+| mesto-noc-4 | Heavy Heart |
+| mesto-noc-5 | Folk Round |
+| hostinec-4 | Crunk Knight |
+| hostinec-5 | Kings of Tara |
+| hostinec-6 | Errigal |
+| kostel-3 | Long Road Ahead |
+| vyprava-3 | Skye Cuillin |
+| vyprava-4 | Hidden Past |
+| boj-4 | Heavy Interlude |
+| boj-5 | Darkling |
+| boss-3 | Unholy Knight |
+| smutek-2 | Decline |
 
 ## Zvuky (složka `prostredi/` a `efekty/`)
 Nahrávky z freesound.org s licencí CC0 (volné dílo). Seznam s čísly zvuků je v `zvuky.json`.
